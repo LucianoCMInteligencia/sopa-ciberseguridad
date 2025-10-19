@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sopa de Letras de Ciberseguridad</title>
+  <link rel="stylesheet" href="STYLE.CSS" />
+</head>
+<body>
+  <div id="game-container">
+    <header>
+      <h1>Sopa de Letras de Ciberseguridad</h1>
+      <p>Encuentra las palabras y haz clic en la lista para ver su definición.</p>
+      <div id="page-indicator" aria-live="polite"></div>
+      <div class="header-actions">
+        <button id="hint-btn" class="icon-button" aria-label="Pista (resaltar una palabra no encontrada)">
+          <span class="icon">💡</span> Pista
+        </button>
+        <div class="search-wrap" role="search">
+          <input id="search-input" type="text" placeholder="Buscar palabra en la página…" aria-label="Buscar palabra" />
+          <button id="search-btn" class="icon-button" aria-label="Buscar palabra en la sopa">Buscar</button>
+        </div>
+        <button id="reset-btn" class="icon-button danger" aria-label="Reiniciar el juego">Reiniciar</button>
+      </div>
+    </header>
+
+    <main id="main-content"></main>
+
+    <div class="navigation">
+      <button id="prev-btn" class="nav-button" aria-label="Página anterior">Anterior</button>
+      <div id="nav-center">
+        <button id="dict-btn" class="dict-button" aria-label="Abrir diccionario">Diccionario A–Z</button>
+      </div>
+      <button id="next-btn" class="nav-button" aria-label="Página siguiente">Siguiente</button>
+    </div>
+  </div>
+
+  <div id="definition-modal" class="modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-term" aria-describedby="modal-definition">
+    <div class="modal-content">
+      <button class="close-button" aria-label="Cerrar ventana">&times;</button>
+      <h2 id="modal-term"></h2>
+      <p id="modal-definition"></p>
+    </div>
+  </div>
+
+  <section id="dictionary" class="hidden" hidden>
+    <h2>Diccionario de Ciberseguridad A–Z</h2>
+    <div id="dictionary-content"></div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
